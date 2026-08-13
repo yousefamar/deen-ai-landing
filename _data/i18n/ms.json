@@ -24,10 +24,18 @@
   "jsonLdDescription": "Bot WhatsApp percuma untuk soalan tentang Islam, berlandaskan 167,000+ fatwa sebenar yang dirujuk. ChatGPT Muslim peribadi anda.",
   "_draft": true,
   "_review": "AI review pass 2026-07-06: no changes needed",
+  "downBanner": "Pembantu WhatsApp kami tidak tersedia buat sementara waktu. Tinggalkan nombor anda dan kami akan menghantar mesej sebaik sahaja kami kembali, insya-Allah.",
+  "downTitle": "Kami akan menghantar mesej apabila kami kembali",
+  "downPhonePlaceholder": "Nombor WhatsApp anda, cth. +44 7123 456789",
   "downQuestionPlaceholder": "Pilihan: soalan anda",
+  "downSubmit": "Maklumkan saya",
+  "downThanks": "Diterima, jazakumullahu khairan. Kami akan menghantar mesej sebaik sahaja kami kembali.",
+  "downError": "Berlaku ralat, sila cuba lagi.",
   "chooseTitle": "Di mana saya patut menjawab?",
-  "chooseSubtitle": "Telegram disyorkan, kerana WhatsApp kerap terganggu akibat larangan AI.",
+  "chooseSubtitle": "Saya tidak tersedia di WhatsApp buat sementara waktu. Dapatkan jawapan anda di Telegram sekarang, atau tinggalkan nombor WhatsApp anda dan saya akan menghantar mesej sebaik sahaja saya kembali, insya-Allah.",
   "chooseTelegram": "Teruskan di Telegram",
-  "chooseWhatsApp": "Teruskan di WhatsApp",
-  "chooseRecommended": "Disyorkan"
+  "chooseTelegramHint": "Tersedia sekarang",
+  "chooseWhatsApp": "Maklumkan saya di WhatsApp",
+  "chooseWhatsAppHint": "Saya akan menghantar mesej apabila kembali",
+  "downCountry": "Kod"
 }
