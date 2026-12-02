@@ -37,5 +37,7 @@
   "chooseTelegramHint": "አሁኑኑ ይገኛል",
   "chooseWhatsApp": "በWhatsApp አሳውቁኝ",
   "chooseWhatsAppHint": "እንደተመለስኩ መልእክት እልክልዎታለሁ",
-  "downCountry": "ኮድ"
+  "downCountry": "ኮድ",
+  "closedNotice": "የdeen.ai የጥያቄ አገልግሎት በዲሴምበር 2026 ተዘግቷል። ማስኬዱ ለእኔ በጣም ውድ ሆኖብኝ ነበር። ለእያንዳንዱ ጥያቄ አመሰግናለሁ። ከታች ያለው የእስልምና የAI መሳሪያዎች ማውጫ ክፍት ሆኖ ይቆያል።",
+  "closedTitle": "deen.ai · የእስልምና የAI መሳሪያዎች"
 }

@@ -37,5 +37,7 @@
   "chooseTelegramHint": "متاح الآن",
   "chooseWhatsApp": "أعلمني على WhatsApp",
   "chooseWhatsAppHint": "سأراسلك عند عودتي",
-  "downCountry": "الرمز"
+  "downCountry": "الرمز",
+  "closedNotice": "أُغلقت خدمة الأسئلة في deen.ai في ديسمبر 2026، فقد أصبح تشغيلها مكلفًا جدًا عليّ. شكرًا لكم على كل سؤال. يبقى دليل أدوات الذكاء الاصطناعي الإسلامية أدناه متاحًا.",
+  "closedTitle": "deen.ai · دليل أدوات الذكاء الاصطناعي الإسلامية"
 }

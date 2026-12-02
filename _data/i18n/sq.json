@@ -37,5 +37,7 @@
   "chooseTelegramHint": "I disponueshëm tani",
   "chooseWhatsApp": "Njoftomë në WhatsApp",
   "chooseWhatsAppHint": "Do të të shkruaj kur të rikthehem",
-  "downCountry": "Kodi"
+  "downCountry": "Kodi",
+  "closedNotice": "Shërbimi i pyetjeve i deen.ai u mbyll në dhjetor 2026. Mbajtja e tij ishte bërë shumë e shtrenjtë për mua. Faleminderit për çdo pyetje. Lista e mjeteve të AI-së për Islamin më poshtë mbetet e hapur.",
+  "closedTitle": "deen.ai · Mjete AI për Islamin"
 }

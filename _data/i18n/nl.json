@@ -37,5 +37,7 @@
   "chooseTelegramHint": "Nu beschikbaar",
   "chooseWhatsApp": "Waarschuw me op WhatsApp",
   "chooseWhatsAppHint": "Ik bericht je zodra ik terug ben",
-  "downCountry": "Code"
+  "downCountry": "Code",
+  "closedNotice": "De vragendienst van deen.ai is in december 2026 gesloten. Het draaiende houden was te duur voor mij geworden. Bedankt voor elke vraag. De lijst met AI-tools voor de islam hieronder blijft open.",
+  "closedTitle": "deen.ai · AI-tools voor de islam"
 }

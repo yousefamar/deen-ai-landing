@@ -37,5 +37,7 @@
   "chooseTelegramHint": "Hozir mavjud",
   "chooseWhatsApp": "WhatsApp'da menga xabar bering",
   "chooseWhatsAppHint": "Qaytganimda sizga xabar yozaman",
-  "downCountry": "Kod"
+  "downCountry": "Kod",
+  "closedNotice": "deen.ai savol-javob xizmati 2026-yil dekabrida yopildi. Uni yuritish men uchun juda qimmat boʻlib qolgan edi. Har bir savol uchun rahmat. Quyidagi Islom uchun sunʼiy intellekt vositalari katalogi ochiq qoladi.",
+  "closedTitle": "deen.ai · Islom uchun sunʼiy intellekt vositalari"
 }

@@ -37,5 +37,7 @@
   "chooseTelegramHint": "Jetzt verfügbar",
   "chooseWhatsApp": "Benachrichtige mich auf WhatsApp",
   "chooseWhatsAppHint": "Ich schreibe dir, sobald ich zurück bin",
-  "downCountry": "Vorwahl"
+  "downCountry": "Vorwahl",
+  "closedNotice": "Der Fragedienst von deen.ai wurde im Dezember 2026 eingestellt. Der Betrieb war für mich zu teuer geworden. Danke für jede Frage. Das Verzeichnis von KI-Tools für den Islam unten bleibt online.",
+  "closedTitle": "deen.ai · KI-Tools für den Islam"
 }

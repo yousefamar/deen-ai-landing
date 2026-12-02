@@ -37,5 +37,7 @@
   "chooseTelegramHint": "Disponível agora",
   "chooseWhatsApp": "Avise-me no WhatsApp",
   "chooseWhatsAppHint": "Enviarei uma mensagem quando voltar",
-  "downCountry": "Código"
+  "downCountry": "Código",
+  "closedNotice": "O serviço de perguntas do deen.ai encerrou em dezembro de 2026. Mantê-lo tinha ficado caro demais para mim. Obrigado por cada pergunta. O diretório de ferramentas de IA para o Islã abaixo continua aberto.",
+  "closedTitle": "deen.ai · Ferramentas de IA para o Islã"
 }

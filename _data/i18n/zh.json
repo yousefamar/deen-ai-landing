@@ -37,5 +37,7 @@
   "chooseTelegramHint": "现在即可使用",
   "chooseWhatsApp": "通过 WhatsApp 通知我",
   "chooseWhatsAppHint": "我恢复后会给你发消息",
-  "downCountry": "区号"
+  "downCountry": "区号",
+  "closedNotice": "deen.ai 的问答服务已于 2026 年 12 月关闭。运营成本对我来说已经太高了。感谢你提出的每一个问题。下方的伊斯兰 AI 工具目录将继续开放。",
+  "closedTitle": "deen.ai · 伊斯兰 AI 工具"
 }

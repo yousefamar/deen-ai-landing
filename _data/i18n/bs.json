@@ -37,5 +37,7 @@
   "chooseTelegramHint": "Dostupno odmah",
   "chooseWhatsApp": "Obavijesti me na WhatsApp",
   "chooseWhatsAppHint": "Javit ću vam se čim se vratim",
-  "downCountry": "Kod"
+  "downCountry": "Kod",
+  "closedNotice": "Servis za pitanja deen.ai zatvoren je u decembru 2026. Njegovo održavanje postalo mi je preskupo. Hvala na svakom pitanju. Imenik AI alata za islam ispod ostaje otvoren.",
+  "closedTitle": "deen.ai · AI alati za islam"
 }

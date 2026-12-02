@@ -35,5 +35,7 @@
   "chooseTelegram": "Continue on Telegram",
   "chooseTelegramHint": "Available right now",
   "chooseWhatsApp": "Notify me on WhatsApp",
-  "chooseWhatsAppHint": "I'll message you when I'm back"
+  "chooseWhatsAppHint": "I'll message you when I'm back",
+  "closedNotice": "deen.ai's question service closed in December 2026. It had become too expensive for me to run. Thank you for every question. The directory of AI tools for Islam below stays open.",
+  "closedTitle": "deen.ai · AI tools for Islam"
 }

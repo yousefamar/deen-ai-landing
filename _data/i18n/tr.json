@@ -37,5 +37,7 @@
   "chooseTelegramHint": "Şu anda müsait",
   "chooseWhatsApp": "WhatsApp'ta bana haber ver",
   "chooseWhatsAppHint": "Döndüğümde size yazacağım",
-  "downCountry": "Kod"
+  "downCountry": "Kod",
+  "closedNotice": "deen.ai'nin soru hizmeti Aralık 2026'da kapandı. Onu çalıştırmak benim için çok pahalı hale gelmişti. Her soru için teşekkür ederim. Aşağıdaki İslam için yapay zekâ araçları dizini açık kalmaya devam ediyor.",
+  "closedTitle": "deen.ai · İslam için yapay zekâ araçları"
 }
