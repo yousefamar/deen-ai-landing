@@ -9,6 +9,7 @@ const lines = [
   "node_modules",
   "vendor",
   "privacy",
+  "acquire",
   "og",
   "CLAUDE.md",
   ...locales.filter((c) => c !== "en"), // generated locale output dirs

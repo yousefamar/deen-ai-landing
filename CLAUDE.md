@@ -66,6 +66,22 @@ python3 -m http.server 8099 --bind 127.0.0.1   # then open http://127.0.0.1:8099
 ```
 Local assets (`/deen.png`, `/islamchat-preview.jpg`, etc.) resolve from repo root, same as Pages.
 
+## For-sale page and visit counter (since 4 Dec 2026)
+- **`acquire/index.html`** = `https://deen.ai/acquire/`, the proof page for the domain sale (plan:
+  vault `projects/deen-ai/research/sale-plan.md`, AL runs the sale from al@amar.io). Hand-written static
+  HTML like `privacy/`, ignored by Eleventy (`gen-ignore.mjs`), so `bot/close.sh` and `site.closed` never
+  change it. English only, deliberately NOT linked from the home page, footer or nav; it is in `sitemap.njk`.
+  **Its copy is Yousef-approved verbatim (title and meta tags reuse it): never reword it without his sign-off.**
+- **GoatCounter** (cookie-free, no personal data; IPs are not stored) on every page: one `<script
+  data-goatcounter=…>` before `</body>` in `index.njk` (outside the `site.closed` block), `privacy/index.html`
+  and `acquire/index.html`. A NEW hand-written page needs the same line. Account `deenai.goatcounter.com`,
+  login al@amar.io (AL's mailbox, so Yousef needs no login); password, secret dashboard link (for buyers)
+  and a read-stats API token are in `~/.config/goatcounter/deenai.env`. Totals:
+  `curl -H "Authorization: Bearer $GOATCOUNTER_API_TOKEN" -H 'Content-Type: application/json'
+  "$GOATCOUNTER_SITE/api/v0/stats/total?start=…&end=…"` (without the Content-Type header the API answers
+  an HTML 401). Counting started 4 Dec 2026; localhost is never counted. The privacy policy covers only the
+  WhatsApp service, so the counter needed no policy change.
+
 ## Gallery image maintenance
 Most `img` values are **remote URLs on the listed projects' own sites**, so they rot:
 SPA rebuilds change hashed asset filenames (`logo.<hash>.png`), domains die, etc. When fixing:
