@@ -34,6 +34,9 @@ Static [Eleventy](https://www.11ty.dev/) site, deployed to **GitHub Pages**.
   the headless-Chrome command below), `robots.txt`, `sitemap.njk` (→ generates `sitemap.xml`), `site.webmanifest`.
 - `.github/workflows/static.yml` — on push to `main`, uploads the whole repo (`path: '.'`) and
   deploys to Pages. **It does NOT build anything** (no Eleventy, no Tailwind).
+  **A push is not live until the run is green**: `gh run list -L 3`. The deploy can fail on a GitHub
+  artifact glitch with nothing wrong in the commit (twice on 4 Dec 2026, ddd8b66); `gh run rerun <id> --failed`
+  fixes it. `bot/close.sh` waits 5 min for the live page and then tells you to check this.
 
 ## ⚠️ The one gotcha that bites every time
 CI builds **nothing** — it serves committed files as-is. So editing `index.njk`, `_data/*.json`, an i18n
