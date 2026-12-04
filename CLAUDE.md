@@ -77,9 +77,9 @@ Local assets (`/deen.png`, `/islamchat-preview.jpg`, etc.) resolve from repo roo
   change it. English only, deliberately NOT linked from the home page, footer or nav; it is in `sitemap.njk`.
   **Its copy is Yousef-approved verbatim (title and meta tags reuse it): never reword it without his sign-off.**
   Since 4 Dec 2026 it carries v4: the asking price (q-ce482e), the "A warm start, for the right steward"
-  section (q-c99f79, bullet 2 = option A of q-73dd65), and the extras "priced by agreement", never free
+  section (q-c99f79; bullet 2 'reaching about 4,500 people' = about 2,600 who came + about 2,000 in the old group, q-e6dfca), and the extras "priced by agreement", never free
   (q-c406cf, q-73dd65). Source of truth = the quote block of vault `projects/deen-ai/research/sale/acquire-page-v4.md`.
-  The 8,970/724, 2,600, 590 and 2,000 figures are frozen at 4 Dec. The anonymised Q&A set stays OFF the public
+  The 8,970/724, 2,600, 4,500 and 2,000 figures are frozen at 4 Dec. The anonymised Q&A set stays OFF the public
   page (beside "We do not sell your data"); the fatwa archive is never offered (copyright).
 - **GoatCounter** (cookie-free, no personal data; IPs are not stored) on every page: one `<script
   data-goatcounter=…>` before `</body>` in `index.njk` (outside the `site.closed` block), `privacy/index.html`
