@@ -75,6 +75,8 @@ Local assets (`/deen.png`, `/islamchat-preview.jpg`, etc.) resolve from repo roo
   HTML like `privacy/`, ignored by Eleventy (`gen-ignore.mjs`), so `bot/close.sh` and `site.closed` never
   change it. English only, deliberately NOT linked from the home page, footer or nav; it is in `sitemap.njk`.
   **Its copy is Yousef-approved verbatim (title and meta tags reuse it): never reword it without his sign-off.**
+  Since 4 Dec 2026 it carries the fuller v2 copy with the asking price (q-ce482e), source of truth = vault
+  `projects/deen-ai/research/sale/acquire-page-v2.md` quote block; the 8,970/724 figures are frozen at 4 Dec.
 - **GoatCounter** (cookie-free, no personal data; IPs are not stored) on every page: one `<script
   data-goatcounter=…>` before `</body>` in `index.njk` (outside the `site.closed` block), `privacy/index.html`
   and `acquire/index.html`. A NEW hand-written page needs the same line. Account `deenai.goatcounter.com`,
