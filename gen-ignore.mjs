@@ -12,6 +12,7 @@ const lines = [
   "acquire",
   "og",
   "CLAUDE.md",
+  "google5d12be4284edb85f.html", // Search Console ownership file: served as-is, never delete (AL ^odd-ibis, 7 Dec 2026)
   ...locales.filter((c) => c !== "en"), // generated locale output dirs
 ];
 writeFileSync(".eleventyignore", lines.join("\n") + "\n");
