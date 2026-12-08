@@ -37,7 +37,7 @@ Static [Eleventy](https://www.11ty.dev/) site, deployed to **GitHub Pages**.
   **A push is not live until the run is green**: `gh run list -L 3`. The deploy can fail on a GitHub
   artifact glitch with nothing wrong in the commit (three times on 4 Dec 2026). Since ce41732's follow-up the
   workflow has separate `build` and `deploy` jobs, so `gh run rerun <id> --failed` reruns only the deploy
-  against the one artifact (in the old single job it re-uploaded and failed on "2 artifacts"). `bot/close.sh` waits 5 min for the live page and then tells you to check this.
+  against the one artifact (in the old single job it re-uploaded and failed on "2 artifacts"). `bot/close.sh` waits 12 min for the live page (Pages serves `max-age=600`, so a fresh fetch can lag 10 min) and then tells you to check this.
 
 ## ⚠️ The one gotcha that bites every time
 CI builds **nothing** — it serves committed files as-is. So editing `index.njk`, `_data/*.json`, an i18n
